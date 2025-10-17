@@ -13,10 +13,10 @@ This project was created using [Spring Initializr](https://start.spring.io/) and
 
 ## ⚙️ Project Setup
 
-### **Build Tool:** Gradle
-### **Language:** Java
-### **Java Version:** 21
-### **Spring Boot Version:** 3.5.6
+- **Build Tool:** Gradle
+- **Language:** Java
+- **Java Version:** 21
+- **Spring Boot Version:** 3.5.6
 
 ---
 
