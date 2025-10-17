@@ -1,0 +1,12 @@
+package com.example.welcome_api;
+
+import org.springframework.boot.SpringApplication;
+import org.springframework.boot.autoconfigure.SpringBootApplication;
+
+@SpringBootApplication //2
+public class WelcomeApiApplication {
+
+    public static void main(String[] args) {
+        SpringApplication.run(WelcomeApiApplication.class, args);
+    }
+}
